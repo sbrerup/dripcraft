@@ -659,6 +659,29 @@ the plugin's size limits for each species.
 Tree Feller was tried first and rejected. Prism did not record its felling by default, and
 it took down same-wood walls touching a tree.
 
+## Shared schematics
+
+Syncmatica Paper lets players share Litematica schematics and where they are placed, so
+people building together see the same outline. A player needs Fabric with MaLiLib,
+Litematica and Syncmatica. Litematica's menu then lists what is shared on the server, and
+a placement of one's own can be shared from there. Players without the mods notice nothing.
+
+Syncmatica itself is a Fabric mod and cannot run on Paper. This plugin is a small,
+separate project that speaks the same protocol. Before a new Minecraft version, Paper
+build or build of the plugin, try it on a test server with a real client.
+
+It runs with its own settings, which it writes to `plugins/SyncmaticaPaper/config.yml` on
+the data volume on first start. Every player may share, download, move and remove any
+shared schematic, and nothing limits how much a player uploads. To tighten that, set
+`permissions.enforce` or `quota.enabled` in that file and run `/syncmatica reload` in
+game as an operator. `/syncmatica list` shows what is shared and `/syncmatica remove ID`
+takes one away. The replies do not come back through `rcon-cli`.
+
+The schematics are in `plugins/SyncmaticaPaper/syncmatics/` and the list of placements in
+`plugins/SyncmaticaPaper/placements.json`, so both are in the backups.
+
+The creative server does not have it.
+
 ## Web map
 
 squaremap draws the world from above as a map in the browser, at `/map/` on the game's

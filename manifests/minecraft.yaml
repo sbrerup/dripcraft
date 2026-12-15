@@ -151,10 +151,11 @@ spec:
               value: "FALSE"
             # Block log with undo, which needs NBT-API, optional voice chat, chest
             # sorting, world pre-generation from the admin panel, Bedrock players
-            # through Geyser and Floodgate, tree felling, Discord chat, the web map
-            # and a record of the mods each client announces (see README).
+            # through Geyser and Floodgate, tree felling, Discord chat, the web map,
+            # a record of the mods each client announces and shared Litematica
+            # schematics (see README).
             - name: MODRINTH_PROJECTS
-              value: nbtapi:h7feK39u,prism:K6DsX6Ko,simple-voice-chat:5OqsnSs7,chestsort-plus:Dftgf7Pm,chunky:RBuKjN4k,geyser:KmriR1ju,timberella:ubeGx8M9,discordsrv:ATlquwiT,squaremap:6wmZVQBO,mod-detector-plugin:Ufk73USj
+              value: nbtapi:h7feK39u,prism:K6DsX6Ko,simple-voice-chat:5OqsnSs7,chestsort-plus:Dftgf7Pm,chunky:RBuKjN4k,geyser:KmriR1ju,timberella:ubeGx8M9,discordsrv:ATlquwiT,squaremap:6wmZVQBO,mod-detector-plugin:Ufk73USj,syncmatica-paper:QBC50FEy
             # ShareCures is built from sharecures/ in this repository (see README).
             # Floodgate for Paper is not on Modrinth. Pinned to one build.
             - name: PLUGINS

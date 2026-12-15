@@ -1501,7 +1501,7 @@ class DripcraftPublicTests(unittest.TestCase):
 
     def test_only_approved_plugins_are_installed(self):
         projects = dict(item.split(":") for item in self.env()["MODRINTH_PROJECTS"]["value"].split(","))
-        self.assertEqual({"nbtapi", "prism", "simple-voice-chat", "chestsort-plus", "chunky", "geyser", "timberella", "discordsrv", "squaremap", "mod-detector-plugin"}, set(projects))
+        self.assertEqual({"nbtapi", "prism", "simple-voice-chat", "chestsort-plus", "chunky", "geyser", "timberella", "discordsrv", "squaremap", "mod-detector-plugin", "syncmatica-paper"}, set(projects))
 
     def test_mod_detector_records_and_never_kicks(self):
         settings = yaml.safe_load((ROOT / "manifests" / "mod-detector.yml").read_text())
